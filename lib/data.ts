@@ -1,10 +1,10 @@
 import { Award, BadgeIndianRupee, BarChart3, BriefcaseBusiness, CheckCircle2, Code2, Megaphone, Palette, PenTool, Rocket, ShieldCheck, Sparkles, Trophy, UsersRound, Zap } from 'lucide-react';
 
 export const brands = ['Myntra', 'Swiggy', 'boAt', 'Zepto', 'Nykaa', 'Razorpay'];
-export const stats = [{ value: '50K+', label: 'teen creators' }, { value: '8Cr+', label: 'paid to talent' }, { value: '1200+', label: 'brand projects' }, { value: '4.8/5', label: 'avg. rating' }];
+export const stats = [{ value: '70L+', label: 'young Indians' }, { value: '8Cr+', label: 'paid to talent' }, { value: '1200+', label: 'brand projects' }, { value: '4.8/5', label: 'avg. rating' }];
 export const features = [
-  { icon: ShieldCheck, title: 'Verified opportunities', text: 'Every project is reviewed for safety, clarity, fair pay, and age-appropriate scope.' },
-  { icon: BadgeIndianRupee, title: 'Fast payouts', text: 'Transparent milestones and UPI-ready payouts help teen talent earn with confidence.' },
+  { icon: ShieldCheck, title: 'Verified opportunities', text: 'Every teen job, student internship, and freelance task is reviewed for safety, clarity, fair pay, and age-appropriate scope.' },
+  { icon: BadgeIndianRupee, title: 'Fast payouts', text: 'Transparent milestones and UPI-ready payouts help teenagers earn money online with confidence.' },
   { icon: Sparkles, title: 'Portfolio growth', text: 'Guided briefs turn real brand work into proof of skill for college and careers.' },
   { icon: UsersRound, title: 'Mentored delivery', text: 'Funngro playbooks and coordinators keep quality high from kickoff to handoff.' }
 ];
