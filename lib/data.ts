@@ -1,6 +1,7 @@
-import { BadgeIndianRupee, BarChart3, BriefcaseBusiness, CheckCircle2, Code2, Megaphone, Palette, PenTool, Rocket, ShieldCheck, Sparkles, UsersRound } from 'lucide-react';
+import { Award, BadgeIndianRupee, BarChart3, BriefcaseBusiness, CheckCircle2, Code2, Megaphone, Palette, PenTool, Rocket, ShieldCheck, Sparkles, Trophy, UsersRound, Zap } from 'lucide-react';
+
 export const brands = ['Myntra', 'Swiggy', 'boAt', 'Zepto', 'Nykaa', 'Razorpay'];
-export const stats = [{ value: '50K+', label: 'teen creators' }, { value: '₹8Cr+', label: 'paid to talent' }, { value: '1,200+', label: 'brand projects' }, { value: '4.8/5', label: 'avg. rating' }];
+export const stats = [{ value: '50K+', label: 'teen creators' }, { value: '8Cr+', label: 'paid to talent' }, { value: '1200+', label: 'brand projects' }, { value: '4.8/5', label: 'avg. rating' }];
 export const features = [
   { icon: ShieldCheck, title: 'Verified opportunities', text: 'Every project is reviewed for safety, clarity, fair pay, and age-appropriate scope.' },
   { icon: BadgeIndianRupee, title: 'Fast payouts', text: 'Transparent milestones and UPI-ready payouts help teen talent earn with confidence.' },
@@ -22,5 +23,14 @@ export const benefits = [
 export const faqs = [
   ['Is Funngro safe for teenagers?', 'Yes. Projects are screened, communication is structured, and payouts are milestone based. Parents can review opportunity details.'],
   ['How much can teens earn?', 'Earnings depend on skills, time, and project complexity. Starter tasks may pay ₹500–₹2,000 while advanced pods can earn significantly more.'],
-  ['What do companies receive?', 'Companies receive curated teen talent, managed briefs, delivery checkpoints, and final assets or insights ready for business use.']
+  ['What do companies receive?', 'Companies receive curated teen talent, managed briefs, delivery checkpoints, and final assets or insights ready for business use.'],
+  ['Do teens need prior work experience?', 'No. Teens can start with beginner-friendly tasks, earn badges, and unlock advanced briefs as their portfolio improves.']
+];
+export const testimonials = [
+  { quote: 'Funngro helped me turn design practice into paid projects and a real portfolio.', name: 'Aarav', role: 'Teen designer' },
+  { quote: 'We received sharp Gen Z feedback in days, not weeks, with clear deliverables.', name: 'Growth lead', role: 'D2C brand' },
+  { quote: 'The managed process made teen hiring structured, responsible, and surprisingly fast.', name: 'Priya', role: 'Founder' }
+];
+export const badges = [
+  { icon: Award, title: 'Rising Creator' }, { icon: Zap, title: 'Fast Shipper' }, { icon: Trophy, title: 'Client Favorite' }
 ];
