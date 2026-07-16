@@ -1,0 +1,4 @@
+import type { Metadata } from 'next';
+import { CTA, FAQ, FeatureGrid, Hero, Logos, Stats, Steps, Testimonials } from '@/components/Sections';
+export const metadata: Metadata = { title: 'Earn Real Money from India’s Biggest Brands', description: 'Discover verified teen projects, brand campaigns, skill-building work, and managed hiring for Gen Z talent.', openGraph: { title: 'Funngro Website Revamp', description: 'Earn real money from India’s biggest brands.' }, twitter: { title: 'Funngro Website Revamp', description: 'Teen talent, verified projects, real payouts.' } };
+export default function Home() { return <><Hero eyebrow="India’s youth talent launchpad" title="Earn Real Money from India's Biggest Brands" text="Funngro connects skilled teenagers with verified companies for content, design, research, testing, and technology projects."/><Stats/><Logos/><FeatureGrid/><Steps/><Testimonials/><FAQ/><CTA/></>; }

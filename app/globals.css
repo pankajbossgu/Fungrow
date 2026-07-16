@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+.dark { color-scheme: dark; }
+html { scroll-behavior: smooth; }
+body { @apply bg-white text-slate-950 antialiased dark:bg-slate-950 dark:text-white; }
+::selection { @apply bg-brand-500 text-white; }
+.container-pad { @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8; }
+.glass { @apply border border-white/60 bg-white/70 shadow-xl shadow-slate-950/5 backdrop-blur-2xl dark:border-white/10 dark:bg-white/5; }
+.gradient-text { @apply bg-gradient-to-r from-brand-500 via-emerald-400 to-teal-400 bg-clip-text text-transparent; }
+.focus-ring { @apply focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-950; }

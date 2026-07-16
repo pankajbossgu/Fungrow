@@ -1,0 +1,5 @@
+'use client';
+import Link from 'next/link';
+import { Moon, Sun, Sprout } from 'lucide-react';
+import { useTheme } from './ThemeProvider';
+export function Navbar() { const { dark, toggle } = useTheme(); return <header className="sticky top-0 z-50 border-b border-slate-200/70 bg-white/80 backdrop-blur-xl dark:border-white/10 dark:bg-slate-950/75"><nav className="container-pad flex h-16 items-center justify-between"><Link href="/" className="flex items-center gap-2 font-bold"><span className="rounded-xl bg-brand-500 p-2 text-white"><Sprout size={20}/></span>Funngro</Link><div className="hidden items-center gap-7 text-sm font-medium text-slate-600 dark:text-slate-300 md:flex"><Link href="/teen" className="hover:text-brand-500">Teen</Link><Link href="/company" className="hover:text-brand-500">Company</Link><a href="#faq" className="hover:text-brand-500">FAQ</a></div><button onClick={toggle} className="focus-ring rounded-full border border-slate-200 p-2 dark:border-white/10" aria-label="Toggle dark mode">{dark ? <Sun size={18}/> : <Moon size={18}/>}</button></nav></header>; }
