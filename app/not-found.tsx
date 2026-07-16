@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export default function NotFound(){return <main className="container-pad flex min-h-[70vh] flex-col items-center justify-center text-center"><p className="text-8xl font-black text-brand-500">404</p><h1 className="mt-4 text-4xl font-black">Page not found</h1><p className="mt-3 max-w-xl text-slate-600 dark:text-slate-300">The page you’re looking for may have moved. Return home or explore the Funngro app.</p><Link href="/" className="focus-ring mt-8 rounded-full bg-brand-500 px-6 py-3 font-bold text-white">Back to home</Link></main>}
