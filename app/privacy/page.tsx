@@ -1,0 +1,5 @@
+import type { Metadata } from 'next';
+import { SimpleHero } from '@/components/ProductSections';
+export const metadata: Metadata={title:'Privacy Policy',description:'Funngro privacy policy for users, teens, parents, and companies.',alternates:{canonical:'/privacy'}};
+export default function Page(){return <><SimpleHero eyebrow="Legal" title="Privacy Policy" text="How Funngro handles account, project, communication, analytics, and payment information."/><Legal items={['We collect information needed to create accounts, match opportunities, and support safe project delivery.','We use data to operate the platform, prevent abuse, process payouts, and improve product quality.','We do not sell personal information. Limited trusted processors help with hosting, analytics, communication, and payments.','Users can request access, correction, or deletion by contacting support.']}/></>}
+function Legal({items}:{items:string[]}){return <section className="container-pad py-16"><div className="glass-card mx-auto max-w-4xl rounded-3xl p-8">{items.map((x,i)=><p className="mt-4 text-slate-600 first:mt-0 dark:text-slate-300" key={x}><b>{i+1}.</b> {x}</p>)}</div></section>}
